@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sri Dewi | Personal Portfolio</title>
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Plus Jakarta Sans & Quicksand -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Quicksand:wght@600;700&display=swap" rel="stylesheet">
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            display: ['"Quicksand"', 'sans-serif'],
+          },
+          colors: {
+            pastelBlue: {
+              50: '#F2F9FF',
+              100: '#E0F2FE',
+              200: '#BAE6FD',
+              400: '#60A5FA',
+              500: '#3B82F6',
+            },
+            softPink: {
+              50: '#FFF5F8',
+              100: '#FFE4EC',
+              200: '#FECDD3',
+              400: '#F472B6',
+              500: '#EC4899',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background: linear-gradient(135deg, #F4FAFF 0%, #FFFFFF 50%, #FFF6F9 100%);
+    }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.8);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.9);
+    }
+  </style>
+</head>
+<body class="text-slate-700 antialiased selection:bg-softPink-200 selection:text-slate-800">
+  <!-- Navbar Minimalis -->
+  <header class="fixed top-0 left-0 right-0 z-50 glass-card shadow-sm shadow-blue-100/40">
+    <nav class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#home" class="font-display text-xl font-bold bg-gradient-to-r from-sky-500 to-pink-400 bg-clip-text text-transparent">
+        Sri Dewi.
+      </a>
+      
+      <!-- Menu Navigasi Desktop -->
+      <div class="hidden sm:flex items-center gap-6 text-sm font-medium text-slate-600">
+        <a href="#home" class="hover:text-sky-500 transition-colors">Home</a>
+        <a href="#about" class="hover:text-pink-500 transition-colors">About Me</a>
+        <a href="#kelebihan" class="hover:text-sky-500 transition-colors">Kelebihan</a>
+        <a href="#hobbies" class="hover:text-pink-500 transition-colors">Hobbies</a>
+        <a href="#extracurricular" class="hover:text-sky-500 transition-colors">Extracurricular</a>
+        <a href="#contact" class="hover:text-pink-500 transition-colors">Contact</a>
+      </div>
+
+      <!-- Tombol Menu Mobile -->
+      <button id="menu-btn" class="sm:hidden p-2 rounded-lg text-slate-600 hover:bg-pastelBlue-100 focus:outline-none" aria-label="Toggle Menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </button>
+    </nav>
+
+    <!-- Dropdown Mobile -->
+    <div id="mobile-menu" class="hidden sm:hidden px-6 pb-4 space-y-2 bg-white/95 border-b border-pink-100 text-sm font-medium">
+      <a href="#home" class="block py-2 text-slate-600 hover:text-sky-500">Home</a>
+      <a href="#about" class="block py-2 text-slate-600 hover:text-pink-500">About Me</a>
+      <a href="#kelebihan" class="block py-2 text-slate-600 hover:text-sky-500">Kelebihan</a>
+      <a href="#hobbies" class="block py-2 text-slate-600 hover:text-pink-500">Hobbies</a>
+      <a href="#extracurricular" class="block py-2 text-slate-600 hover:text-sky-500">Extracurricular</a>
+      <a href="#contact" class="block py-2 text-slate-600 hover:text-pink-500">Contact</a>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-6">
+    <!-- 1. HERO SECTION (HOME) -->
+    <section id="home" class="min-h-screen flex flex-col justify-center items-center text-center pt-24 pb-16 relative">
+      <!-- Dekorasi Lingkaran Pastel -->
+      <div class="absolute top-28 left-10 w-48 h-48 bg-pastelBlue-200/40 rounded-full blur-3xl -z-10"></div>
+      <div class="absolute bottom-20 right-10 w-56 h-56 bg-softPink-200/40 rounded-full blur-3xl -z-10"></div>
+
+      <span class="inline-block px-4 py-1.5 mb-5 text-xs font-semibold tracking-wider uppercase rounded-full bg-pastelBlue-100 text-sky-600 border border-pastelBlue-200">
+        Personal Portfolio
+      </span>
+
+      <h1 class="font-display text-4xl sm:text-5xl md:text-6xl font-bold text-slate-800 leading-tight max-w-3xl">
+        Hi! Welcome to my <span class="bg-gradient-to-r from-sky-400 to-pink-400 bg-clip-text text-transparent">personal portfolio</span> website.
+      </h1>
+
+      <p class="mt-5 text-base sm:text-lg text-slate-500 font-medium italic">
+        “A journey full of knowledge and new things”
+      </p>
+
+      <!-- Tombol Navigasi Cepat -->
+      <div class="mt-9 flex flex-wrap justify-center gap-3 sm:gap-4">
+        <a href="#about" class="px-6 py-3 rounded-full bg-gradient-to-r from-sky-400 to-blue-400 text-white font-semibold text-sm shadow-md shadow-sky-200 hover:shadow-lg hover:-translate-y-0.5 transition-all">
+          About Me
+        </a>
+        <a href="#kelebihan" class="px-6 py-3 rounded-full bg-pastelBlue-100 text-sky-600 border border-pastelBlue-200 font-semibold text-sm hover:bg-pastelBlue-200/70 hover:-translate-y-0.5 transition-all">
+          Kelebihan
+        </a>
+        <a href="#hobbies" class="px-6 py-3 rounded-full bg-softPink-100 text-pink-600 border border-softPink-200 font-semibold text-sm hover:bg-softPink-200/70 hover:-translate-y-0.5 transition-all">
+          Hobbies
+        </a>
+        <a href="#extracurricular" class="px-6 py-3 rounded-full bg-pastelBlue-100 text-sky-600 border border-pastelBlue-200 font-semibold text-sm hover:bg-pastelBlue-200/70 hover:-translate-y-0.5 transition-all">
+          Extracurricular Activities
+        </a>
+        <a href="#contact" class="px-6 py-3 rounded-full bg-gradient-to-r from-pink-400 to-rose-400 text-white font-semibold text-sm shadow-md shadow-pink-200 hover:shadow-lg hover:-translate-y-0.5 transition-all">
+          Contact
+        </a>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT ME SECTION -->
+    <section id="about" class="py-20 scroll-mt-16">
+      <div class="glass-card rounded-3xl p-8 sm:p-12 shadow-xl shadow-pink-100/40 border border-pastelBlue-100">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-10 items-center">
+          
+          <!-- Kolom Teks (Kiri) -->
+          <div class="md:col-span-7 space-y-4">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-softPink-100 text-pink-500 text-xs font-semibold">
+              <span>✦</span> About Me
+            </div>
+            <h2 class="font-display text-3xl font-bold text-slate-800">
+              Kenalan Lebih Dekat
+            </h2>
+            <p class="text-slate-600 leading-relaxed text-base sm:text-lg">
+              Haii my name is <span class="font-semibold text-sky-600">Sri Dewi</span>. Aku adalah seorang pelajar <span class="font-semibold text-pink-500">SMKN 1 GARUT</span> jurusan Pengembangan Perangkat Lunak dan Gim atau bisa disebut dengan jurusan <span class="font-semibold text-sky-600">PPLG</span>. Aku suka mempelajari hal-hal baru dan ingin terus mengembangkan kemampuan diri aku.
+            </p>
+            <div class="pt-3 flex flex-wrap gap-4">
+              <a href="#kelebihan" class="inline-flex items-center gap-2 text-sm font-semibold text-sky-500 hover:text-pink-500 transition-colors">
+                Lihat Kelebihan Saya →
+              </a>
+            </div>
+          </div>
+
+          <!-- Kolom Foto (Kanan) -->
+          <div class="md:col-span-5 flex flex-col items-center">
+            <div class="relative group">
+              <div class="absolute -inset-2 bg-gradient-to-tr from-sky-200 via-pink-200 to-sky-100 rounded-3xl blur-sm opacity-80 group-hover:opacity-100 transition-opacity"></div>
+              <div class="relative bg-white p-2.5 rounded-3xl shadow-md">
+                <img src="foto.png" alt="Foto Sri Dewi" class="w-64 h-72 sm:w-72 sm:h-80 object-cover rounded-2xl">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. KELEBIHAN SECTION -->
+    <section id="kelebihan" class="py-20 scroll-mt-16">
+      <div class="text-center max-w-xl mx-auto mb-12">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-softPink-100 text-pink-500 text-xs font-semibold mb-3">
+          ✦ My Strengths
+        </span>
+        <h2 class="font-display text-3xl font-bold text-slate-800">Kelebihan</h2>
+        <p class="text-slate-500 text-sm mt-2">Hal-hal positif yang terus mendorong saya untuk berkembang.</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-3xl mx-auto">
+        <!-- Kelebihan 1 -->
+        <div class="glass-card rounded-2xl p-6 shadow-md shadow-sky-100/50 border border-pastelBlue-100 hover:-translate-y-1 transition-transform flex items-start gap-4">
+          <div class="w-12 h-12 shrink-0 rounded-2xl bg-pastelBlue-100 text-sky-500 flex items-center justify-center text-2xl">
+            💡
+          </div>
+          <div>
+            <h3 class="font-display font-bold text-lg text-slate-800">Suka mempelajari hal-hal baru</h3>
+            <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">
+              Selalu antusias mengeksplorasi ilmu, teknologi, dan keterampilan baru untuk mengasah kemampuan diri.
+            </p>
+          </div>
+        </div>
+
+        <!-- Kelebihan 2 -->
+        <div class="glass-card rounded-2xl p-6 shadow-md shadow-pink-100/50 border border-softPink-100 hover:-translate-y-1 transition-transform flex items-start gap-4">
+          <div class="w-12 h-12 shrink-0 rounded-2xl bg-softPink-100 text-pink-500 flex items-center justify-center text-2xl">
+            🌏
+          </div>
+          <div>
+            <h3 class="font-display font-bold text-lg text-slate-800">Suka belajar bahasa asing</h3>
+            <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">
+              Tertarik mempelajari kosakata baru, pelafalan, dan budaya dari berbagai bahasa asing.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. HOBBIES SECTION -->
+    <section id="hobbies" class="py-20 scroll-mt-16">
+      <div class="text-center max-w-xl mx-auto mb-12">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-pastelBlue-100 text-sky-600 text-xs font-semibold mb-3">
+          ✦ My Interests
+        </span>
+        <h2 class="font-display text-3xl font-bold text-slate-800">Hobbies</h2>
+        <p class="text-slate-500 text-sm mt-2">Hal-hal sederhana yang saya nikmati di waktu luang.</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+        <div class="glass-card rounded-2xl p-6 text-center shadow-md shadow-sky-100/50 border border-pastelBlue-100 hover:-translate-y-1 transition-transform">
+          <div class="w-14 h-14 mx-auto mb-4 rounded-2xl bg-pastelBlue-100 text-sky-500 flex items-center justify-center text-2xl">
+            🎧
+          </div>
+          <h3 class="font-display font-bold text-lg text-slate-800">Mendengarkan musik</h3>
+          <p class="text-xs text-slate-500 mt-1.5">Menemani waktu belajar dan bersantai.</p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-6 text-center shadow-md shadow-pink-100/50 border border-softPink-100 hover:-translate-y-1 transition-transform">
+          <div class="w-14 h-14 mx-auto mb-4 rounded-2xl bg-softPink-100 text-pink-500 flex items-center justify-center text-2xl">
+          </div>
+
+        <div class="glass-card rounded-2xl p-6 text-center shadow-md shadow-sky-100/50 border border-pastelBlue-100 hover:-translate-y-1 transition-transform">
+          <div class="w-14 h-14 mx-auto mb-4 rounded-2xl bg-pastelBlue-100 text-sky-500 flex items-center justify-center text-2xl">
+            🎬
+          </div>
+          <h3 class="font-display font-bold text-lg text-slate-800">Menonton</h3>
+          <p class="text-xs text-slate-500 mt-1.5">Menikmati tayangan inspiratif dan hiburan.</p>
+        </div>
+      </div>
+
+      <div class="text-center mt-10">
+        <a href="#extracurricular" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-softPink-100 text-pink-600 text-sm font-semibold hover:bg-softPink-200/70 transition-colors">
+          Lanjut ke Extracurricular Activities ↓
+        </a>
+      </div>
+    </section>
+
+    <!-- 5. EXTRACURRICULAR ACTIVITIES SECTION -->
+    <section id="extracurricular" class="py-20 scroll-mt-16">
+      <div class="text-center max-w-xl mx-auto mb-12">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-softPink-100 text-pink-500 text-xs font-semibold mb-3">
+          ✦ School Involvement
+        </span>
+        <h2 class="font-display text-3xl font-bold text-slate-800">Extracurricular Activities</h2>
+      </div>
+
+      <div class="max-w-3xl mx-auto glass-card rounded-3xl p-8 sm:p-10 shadow-xl shadow-sky-100/50 border border-softPink-100">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-slate-100">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-sky-500">Extracurricular</span>
+            <h3 class="font-display text-2xl font-bold text-slate-800 mt-1">Korean Club</h3>
+          </div>
+          <span class="self-start sm:self-center px-4 py-1.5 rounded-full bg-gradient-to-r from-sky-100 to-pink-100 text-slate-700 text-sm font-semibold border border-pink-200/60">
+            Position: Anggota
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-6">
+          <div class="p-5 rounded-2xl bg-pastelBlue-50/70 border border-pastelBlue-100">
+            <h4 class="font-display font-bold text-sky-600 text-sm uppercase tracking-wide mb-2">
+              Activities
+            </h4>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Participating in extracurricular activities at school and learning a new language.
+            </p>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-softPink-50/70 border border-softPink-100">
+            <h4 class="font-display font-bold text-pink-500 text-sm uppercase tracking-wide mb-2">
+              Experience
+            </h4>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              Learning about teamwork, discipline, responsibility, and self-confidence.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CONTACT SECTION -->
+    <section id="contact" class="py-20 scroll-mt-16">
+      <div class="max-w-3xl mx-auto glass-card rounded-3xl p-8 sm:p-12 text-center shadow-xl shadow-pink-100/40 border border-pastelBlue-100">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-pastelBlue-100 text-sky-600 text-xs font-semibold mb-3">
+          ✦ Let's Connect
+        </span>
+        <h2 class="font-display text-3xl font-bold text-slate-800">Contact Me</h2>
+        <p class="text-slate-500 text-sm mt-2 max-w-md mx-auto">
+          Yuk terhubung dan berteman lewat media sosial di bawah ini!
+        </p>
+
+        <div class="mt-8 flex flex-wrap justify-center gap-4">
+          <!-- Instagram -->
+          <a href="https://instagram.com/sri_dewi1011" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-6 py-3 rounded-full bg-softPink-100 text-pink-600 text-sm font-semibold border border-softPink-200 hover:bg-softPink-200/70 hover:-translate-y-0.5 transition-all shadow-sm">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+            </svg>
+            Instagram
+          </a>
+
+          <!-- TikTok -->
+          <a href="https://tiktok.com/@sr_srynaa" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-6 py-3 rounded-full bg-pastelBlue-100 text-sky-600 text-sm font-semibold border border-pastelBlue-200 hover:bg-pastelBlue-200/70 hover:-translate-y-0.5 transition-all shadow-sm">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+            </svg>
+            TikTok
+          </a>
+
+          <!-- GitHub -->
+          <a href="https://github.com/sridewi38475" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-6 py-3 rounded-full bg-slate-100 text-slate-700 text-sm font-semibold border border-slate-200 hover:bg-slate-200/70 hover:-translate-y-0.5 transition-all shadow-sm">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+            </svg>
+            GitHub
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="mt-12 py-8 border-t border-pink-100/80 text-center text-sm text-slate-500 bg-white/60">
+    <p class="font-display font-semibold text-slate-700">Sri Dewi — X PPLG • SMKN 1 Garut</p>
+    <p class="text-xs mt-1 text-slate-400">A journey full of knowledge and new things</p>
+  </footer>
+
+  <!-- Script Menu Mobile -->
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+  </script>
+</body>
+</html>
